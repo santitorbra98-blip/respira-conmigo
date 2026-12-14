@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Respira Conmigo · Propuesta de diseño web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.css">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#">Respira Conmigo<small>Logotipo provisional</small></a>
+  <nav><a href="#clinica">Respira Conmigo</a><a href="#isabel">Isabel Zaldúa</a><a href="#medicaer">MedicAer</a><a href="#catalogo">Catálogo</a><a href="#clinica-espacio">La clínica</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn" href="#contacto">Pedir cita</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuMovil"><i></i><i></i></button>
+</header>
+<div class="menu-movil" id="menuMovil" hidden>
+  <nav aria-label="Menú principal">
+    <a href="#clinica">Respira Conmigo</a><a href="#isabel">Isabel Zaldúa</a><a href="#medicaer">MedicAer</a>
+    <a href="#catalogo">Catálogo</a><a href="#clinica-espacio">La clínica</a><a href="#faq">Preguntas frecuentes</a><a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn" href="#contacto">Pedir cita</a>
+</div>
+
+<section class="hero" id="hero">
+  <div class="paisaje" aria-hidden="true">
+    <div class="sol"></div>
+    <svg class="nubes" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMin slice">
+      <g class="nube" id="nube1"><ellipse cx="200" cy="110" rx="120" ry="34"/><ellipse cx="150" cy="92" rx="58" ry="40"/><ellipse cx="235" cy="84" rx="70" ry="48"/></g>
+      <g class="nube" id="nube2" opacity=".7"><ellipse cx="900" cy="70" rx="90" ry="24"/><ellipse cx="870" cy="56" rx="44" ry="30"/><ellipse cx="925" cy="52" rx="52" ry="34"/></g>
+      <g class="nube" id="nube3" opacity=".55"><ellipse cx="1260" cy="160" rx="140" ry="30"/><ellipse cx="1220" cy="142" rx="64" ry="36"/><ellipse cx="1300" cy="136" rx="78" ry="44"/></g>
+    </svg>
+    <svg class="colinas" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="gCol1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEFE3"/><stop offset="1" stop-color="#EEF7F1"/></linearGradient>
+        <linearGradient id="gCol2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE2CC"/><stop offset="1" stop-color="#E2F2E8"/></linearGradient>
+        <linearGradient id="gCol3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A3D4B5"/><stop offset="1" stop-color="#D3EBDC"/></linearGradient>
+      </defs>
+      <path class="colina c1" d="M-100 170 C 120 90, 340 120, 560 140 S 980 80, 1200 120 S 1520 150, 1600 130 L 1600 320 L -100 320 Z" fill="url(#gCol1)"/>
+      <path class="colina c2" d="M-100 220 C 160 160, 380 210, 640 190 S 1060 150, 1300 200 S 1560 210, 1600 190 L 1600 320 L -100 320 Z" fill="url(#gCol2)"/>
+      <path class="colina c3" d="M-100 270 C 200 230, 420 280, 720 255 S 1180 230, 1440 265 L 1600 260 L 1600 320 L -100 320 Z" fill="url(#gCol3)"/>
+    </svg>
+    <svg class="brisa" id="brisa"></svg>
+  </div>
+  <div class="stage">
+    <div class="copy">
+      <div class="step" data-step="0">
+        <span class="eyebrow">Fisioterapia respiratoria · Tenerife</span>
+        <h1>Respirar bien <em>lo cambia todo.</em></h1>
+        <p>Acompáñanos en una respiración. Desliza despacio.</p>
+      </div>
+      <div class="step" data-step="1">
+        <span class="eyebrow">Vía aérea superior</span>
+        <h2>Todo empieza <em>en la nariz.</em></h2>
+        <p>La respiración empieza antes de llegar al pulmón. La nariz filtra, calienta y humedece el aire que respiras.</p>
+      </div>
+      <div class="step" data-step="2">
+        <span class="eyebrow">Vía aérea</span>
+        <h2>El aire <em>recorre su camino.</em></h2>
+        <p>Secreciones, tos, patrón respiratorio: valoramos todo el recorrido para entender qué ocurre.</p>
+      </div>
+      <div class="step" data-step="3">
+        <span class="eyebrow">Pulmones y musculatura</span>
+        <h2>Y llega <em>a tus pulmones.</em></h2>
+        <p>Valoramos, tratamos, entrenamos y reevaluamos. Cada persona respira de una forma diferente.</p>
+      </div>
+      <div class="step" data-step="4">
+        <span class="eyebrow">Clínica Respira Conmigo · MedicAer Canarias</span>
+        <h2>Respirar bien lo cambia todo. <em>Respira Conmigo.</em></h2>
+        <div class="ctas"><a class="btn" href="#contacto">Pedir cita</a><a class="btn ghost" href="#medicaer">Conocer MedicAer</a></div>
+      </div>
+    </div>
+
+    <div class="figure">
+      <svg id="person" viewBox="70 40 460 850" role="img" aria-label="Ilustración de una mujer de frente, con los ojos cerrados y gesto sereno: el aire entra por la nariz, baja por la vía aérea y llega a los pulmones, de donde salen mariposas.">
+        <defs>
+          <linearGradient id="gLine" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#9B86D3"/><stop offset="1" stop-color="#C6B5EA"/>
+          </linearGradient>
+          <radialGradient id="gCopa" cx="50%" cy="35%" r="75%">
+            <stop offset="0" stop-color="#F3FAF5"/><stop offset=".6" stop-color="#DCEFE4"/><stop offset="1" stop-color="#C9C0EE"/>
+          </radialGradient>
+          <radialGradient id="gGlow"><stop offset="0" stop-color="#8FC4E8" stop-opacity=".7"/><stop offset="1" stop-color="#8FC4E8" stop-opacity="0"/></radialGradient>
+          <linearGradient id="gCuerpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#F4F0FC" stop-opacity=".78"/></linearGradient>
+          <linearGradient id="gPiel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9F5"/><stop offset="1" stop-color="#FBEFEA"/></linearGradient>
+          <linearGradient id="gPelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B7A3E4"/><stop offset=".55" stop-color="#C9BAEE"/><stop offset="1" stop-color="#DCD2F5" stop-opacity=".9"/></linearGradient>
+          <linearGradient id="gFundido" x1="0" y1="0" x2="0" y2="1"><stop offset=".72" stop-color="#fff"/><stop offset=".97" stop-color="#000"/></linearGradient>
+          <mask id="mFundido" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="900"><rect x="0" y="0" width="600" height="900" fill="url(#gFundido)"/></mask>
+          <radialGradient id="gMejilla"><stop offset="0" stop-color="#F4B8C4" stop-opacity=".55"/><stop offset="1" stop-color="#F4B8C4" stop-opacity="0"/></radialGradient>
+        </defs>
+
+        <!-- Melena (detrás de la cara) -->
+        <g id="melena" opacity="0">
+          <path id="peloFondo" fill="url(#gPelo)" d="M300 78 C 212 78, 190 150, 196 222 C 200 290, 186 356, 160 428 C 178 440, 196 432, 210 446 C 230 440, 250 426, 260 402 C 264 366, 264 334, 264 304 L 336 304 C 336 334, 336 366, 340 402 C 350 426, 370 440, 390 446 C 404 432, 422 440, 440 428 C 414 356, 400 290, 404 222 C 410 150, 388 78, 300 78 Z"/>
+          <g class="mechones">
+            <path class="mechon" d="M214 170 C 206 240, 208 320, 186 404"/>
+            <path class="mechon" d="M230 200 C 226 270, 232 340, 222 410"/>
+            <path class="mechon" d="M386 170 C 394 240, 392 320, 414 404"/>
+            <path class="mechon" d="M370 200 C 374 270, 368 340, 378 410"/>
+          </g>
+        </g>
+
+        <!-- Torso (relleno y contorno) -->
+        <g id="pecho" mask="url(#mFundido)">
+          <path id="cuerpo" fill="url(#gCuerpo)" opacity="0" d="M284 300 L 282 362 C 280 392, 252 402, 202 414 C 150 426, 120 462, 110 522 C 100 602, 104 762, 110 890 L 490 890 C 496 762, 500 602, 490 522 C 480 462, 450 426, 398 414 C 348 402, 320 392, 318 362 L 316 300 Z"/>
+          <path class="body-line" id="front" d="M284 312 C 283 330, 282 346, 282 362 C 280 392, 252 402, 202 414 C 150 426, 120 462, 110 522 C 100 602, 104 762, 110 890"/>
+          <path class="body-line" id="back" d="M316 312 C 317 330, 318 346, 318 362 C 320 392, 348 402, 398 414 C 450 426, 480 462, 490 522 C 500 602, 496 762, 490 890"/>
+          <path class="body-line fina" id="clavicula" d="M236 440 C 262 448, 284 446, 296 440 M304 440 C 316 446, 338 448, 364 440"/>
+        </g>
+
+        <!-- Cara -->
+        <g id="cabeza">
+          <path id="cara" fill="url(#gPiel)" class="body-line" d="M300 110 C 350 110, 376 150, 376 202 C 376 252, 360 286, 332 308 C 318 318, 309 322, 300 322 C 291 322, 282 318, 268 308 C 240 286, 224 252, 224 202 C 224 150, 250 110, 300 110 Z"/>
+          <ellipse class="mejilla" cx="256" cy="252" rx="24" ry="14" fill="url(#gMejilla)" opacity="0"/>
+          <ellipse class="mejilla" cx="344" cy="252" rx="24" ry="14" fill="url(#gMejilla)" opacity="0"/>
+          <path class="rasgo ceja" d="M250 186 C 260 179, 275 178, 288 183"/>
+          <path class="rasgo ceja" d="M312 183 C 325 178, 340 179, 350 186"/>
+          <g class="ojos">
+            <path class="rasgo ojo" d="M254 210 C 262 219, 278 219, 286 210"/>
+            <path class="rasgo ojo" d="M314 210 C 322 219, 338 219, 346 210"/>
+            <path class="rasgo pestana" d="M258 214 l -5 4 M266 218 l -3 5 M276 218 l 1 5 M342 214 l 5 4 M334 218 l 3 5 M324 218 l -1 5"/>
+          </g>
+          <path class="rasgo" id="nariz" d="M297 214 C 296 232, 291 246, 289 254 C 289 261, 295 263, 300 260 C 305 263, 311 261, 311 254"/>
+          <path class="rasgo" id="boca" d="M283 286 C 292 293, 308 293, 317 286"/>
+          <path class="rasgo fina" d="M292 298 C 297 300, 303 300, 308 298"/>
+          <!-- Flequillo -->
+          <path id="flequillo" fill="url(#gPelo)" d="M300 94 C 256 94, 226 126, 220 186 C 236 148, 264 124, 300 116 C 336 124, 364 148, 380 186 C 374 126, 344 94, 300 94 Z"/>
+          <path class="brillo-pelo" d="M248 118 C 266 102, 286 97, 296 98 M314 102 C 330 104, 344 112, 352 120"/>
+        </g>
+
+        <!-- Brillo en la nariz y remolinos de aire -->
+        <circle id="noseGlow" cx="300" cy="258" r="30" fill="url(#gGlow)" opacity="0"/>
+        <g class="swirl" id="swirl">
+          <path d="M160 238 C 200 236, 244 252, 290 259"/>
+          <path d="M150 276 C 196 282, 250 274, 292 262"/>
+          <path d="M440 240 C 400 238, 356 252, 310 259"/>
+        </g>
+
+        <!-- Pulmones -->
+        <g id="lungWrap">
+          <g id="lung" opacity="0">
+            <path fill="url(#gCopa)" stroke="#A9CDB8" stroke-width="1.5" d="M262 452 C 226 460, 196 520, 186 600 C 178 680, 186 760, 210 792 C 232 810, 270 804, 282 784 C 290 720, 288 640, 286 580 C 284 530, 280 470, 262 452 Z"/>
+            <path fill="url(#gCopa)" stroke="#A9CDB8" stroke-width="1.5" d="M338 452 C 374 460, 404 520, 414 600 C 422 680, 414 760, 390 792 C 368 810, 330 804, 318 784 C 310 720, 312 640, 314 580 C 316 530, 320 470, 338 452 Z"/>
+          </g>
+          <g class="bronchi" id="bronchi">
+            <path d="M300 520 C 284 540, 254 572, 226 640"/>
+            <path d="M300 520 C 286 560, 272 640, 262 748"/>
+            <path d="M300 520 C 288 532, 270 520, 252 488"/>
+            <path d="M246 592 C 226 636, 212 700, 212 762"/>
+            <path d="M268 612 C 254 664, 246 724, 248 784"/>
+            <path d="M300 520 C 316 540, 346 572, 374 640"/>
+            <path d="M300 520 C 314 560, 328 640, 338 748"/>
+            <path d="M300 520 C 312 532, 330 520, 348 488"/>
+            <path d="M354 592 C 374 636, 388 700, 388 762"/>
+            <path d="M332 612 C 346 664, 354 724, 352 784"/>
+          </g>
+        </g>
+
+        <!-- Hojas que brotan en los bronquios -->
+        <g id="hojasArbol"></g>
+
+        <!-- Recorrido del aire: entra por la nariz, baja por la tráquea hasta la carina -->
+        <path id="particlePath" fill="none" stroke="none" d="M150 262 C 210 266, 262 262, 300 259 C 300 290, 300 330, 300 380 L 300 520"/>
+        <path id="airPath" class="air-trail" d="M300 259 C 300 290, 300 330, 300 380 L 300 520"/>
+        <path id="airCore" class="air-core" d="M300 259 C 300 290, 300 330, 300 380 L 300 520"/>
+        <!-- Ráfagas de aire (se generan en js/portada.js) -->
+        <g id="rafEntrada" class="raf" opacity="0"></g>
+        <g id="rafTraquea" class="raf" opacity="0"></g>
+        <g id="rafBronquios" class="raf" opacity="0"></g>
+
+      </svg>
+    </div>
+  </div>
+  <div class="bf-capa" id="bfCapa"></div>
+  <div class="hint" id="hint"><i></i>Desliza para respirar</div>
+</section>
+
+<!-- ============ DOS ÁREAS (PORTALES) ============ -->
+<section class="portales" id="areas">
+  <div class="sec-head reveal">
+    <span class="eyebrow">Un mismo ecosistema respiratorio</span>
+    <h2 class="sec-title">Dos áreas especializadas. <em>Un mismo compromiso con tu respiración.</em></h2>
+  </div>
+  <div class="portal-row">
+    <a class="portal portal-rc" href="#metodo" data-target="#metodo">
+      <svg class="portal-art" viewBox="0 0 400 300" aria-hidden="true">
+        <path d="M200 40 C 150 60, 120 140, 130 220 C 135 260, 175 270, 195 250 L 200 120 L 205 250 C 225 270, 265 260, 270 220 C 280 140, 250 60, 200 40 Z" />
+      </svg>
+      <span class="eyebrow">Clínica</span>
+      <h3>Respira Conmigo</h3>
+      <p>Fisioterapia respiratoria en Tenerife para bebés, niños y adultos. Más de 20 años de experiencia profesional.</p>
+      <span class="btn">Pedir cita</span>
+    </a>
+    <a class="portal portal-ma" href="#medicaer" data-target="#medicaer">
+      <svg class="portal-art" viewBox="0 0 400 300" aria-hidden="true">
+        <path d="M260 60 A 90 90 0 1 0 330 200 A 70 70 0 1 1 260 60 Z" />
+        <circle cx="120" cy="80" r="3"/><circle cx="90" cy="150" r="2"/><circle cx="170" cy="60" r="2.5"/>
+      </svg>
+      <span class="eyebrow">Sueño y dispositivos</span>
+      <h3>MedicAer Canarias</h3>
+      <p>Sueño, CPAP, dispositivos y soluciones respiratorias con asesoramiento.</p>
+      <span class="btn btn-blue">Conocer MedicAer</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ MÉTODO ============ -->
+<section class="metodo" id="metodo">
+  <div class="sec-head">
+    <span class="eyebrow">Nuestro método</span>
+    <h2 class="sec-title">Respirar es mucho más que <em>mover aire.</em></h2>
+    <p class="sec-lead">La valoración permite comprender qué ocurre, establecer objetivos y decidir qué puede aportar realmente la fisioterapia respiratoria.</p>
+  </div>
+  <div class="metodo-track" id="metodoTrack">
+    <svg class="metodo-svg" id="metodoSvg" aria-hidden="true">
+      <path id="metodoBase" class="metodo-base"/>
+      <path id="metodoPath" class="metodo-line"/>
+    </svg>
+    <ol class="metodo-steps">
+      <li class="mstep"><span class="mdot"></span><b>01</b><h3>Valoramos</h3><p>Conocemos tus síntomas, antecedentes y objetivos. Exploramos patrón respiratorio, tos, fuerza y tolerancia al esfuerzo.</p></li>
+      <li class="mstep"><span class="mdot"></span><b>02</b><h3>Tratamos</h3><p>Elegimos las técnicas que necesitas: aclaramiento, control respiratorio, movilidad torácica y educación.</p></li>
+      <li class="mstep"><span class="mdot"></span><b>03</b><h3>Entrenamos</h3><p>Ejercicio y entrenamiento de la musculatura respiratoria, adaptados, progresivos y monitorizados.</p></li>
+      <li class="mstep"><span class="mdot"></span><b>04</b><h3>Reevaluamos</h3><p>Medimos la evolución y ajustamos el plan. Enseñamos para que ganes autonomía.</p></li>
+    </ol>
+    <div class="guide" id="metodoGuide"></div>
+  </div>
+  <blockquote class="quote reveal">«Primero valoramos. <em>Después decidimos qué necesitas.</em>»</blockquote>
+</section>
+
+
+<!-- ============ ÁREAS CLÍNICAS ============ -->
+<section class="areas" id="clinica">
+  <div class="sec-head">
+    <span class="eyebrow">Áreas de atención</span>
+    <h2 class="sec-title">Cada persona <em>respira de una forma diferente.</em></h2>
+    <p class="sec-lead">Valoramos, tratamos y entrenamos de forma individualizada. Estas son las áreas en las que te acompañamos.</p>
+  </div>
+
+  <article class="area" id="a-pediatria">
+    <div class="area-text">
+      <span class="eyebrow">Pediatría y prematuridad</span>
+      <h3>Cada niño necesita una atención diferente</h3>
+      <p>Atendemos a bebés, niños y adolescentes con necesidades respiratorias, desde dificultades de manejo de secreciones hasta enfermedades crónicas y secuelas de la prematuridad. Adaptamos la valoración y las técnicas a la edad y situación clínica. Enseñamos a las familias medidas de cuidado respiratorio y cuándo consultar. No todos los catarros requieren fisioterapia.</p>
+      <a class="btn" href="#contacto">Pedir cita pediátrica</a>
+    </div>
+    <div class="area-art">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <circle cx="90" cy="80" r="40" class="soft"/><circle cx="410" cy="300" r="60" class="soft"/>
+        <g id="mariquita">
+          <ellipse cx="170" cy="300" rx="60" ry="10" fill="#E9E1F8"/>
+          <circle cx="170" cy="225" r="68" fill="#F7B3AA"/>
+          <path d="M170 160 L170 292" stroke="#E58F86" stroke-width="3"/>
+          <circle cx="140" cy="215" r="11" fill="#E58F86"/><circle cx="200" cy="215" r="11" fill="#E58F86"/>
+          <circle cx="135" cy="258" r="8" fill="#E58F86"/><circle cx="205" cy="258" r="8" fill="#E58F86"/>
+          <circle cx="170" cy="160" r="36" fill="#6B56A8"/>
+          <circle cx="157" cy="152" r="8" fill="#fff"/><circle cx="183" cy="152" r="8" fill="#fff"/>
+          <circle cx="158" cy="153" r="4" fill="#2E2A40"/><circle cx="184" cy="153" r="4" fill="#2E2A40"/>
+          <path d="M160 172 Q170 180 180 172" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M156 126 C 150 108, 138 104, 132 110 M184 126 C 190 108, 202 104, 208 110" stroke="#6B56A8" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </g>
+        <g id="rana">
+          <ellipse cx="330" cy="300" rx="64" ry="10" fill="#E9E1F8"/>
+          <ellipse cx="330" cy="245" rx="74" ry="58" fill="#BFE3C4"/>
+          <circle cx="298" cy="188" r="24" fill="#BFE3C4"/><circle cx="362" cy="188" r="24" fill="#BFE3C4"/>
+          <circle cx="298" cy="186" r="13" fill="#fff"/><circle cx="362" cy="186" r="13" fill="#fff"/>
+          <circle cx="300" cy="188" r="6" fill="#2E2A40"/><circle cx="364" cy="188" r="6" fill="#2E2A40"/>
+          <path d="M300 238 Q330 262 360 238" stroke="#7FBF8A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <circle cx="285" cy="228" r="8" fill="#F7C6C0" opacity=".7"/><circle cx="375" cy="228" r="8" fill="#F7C6C0" opacity=".7"/>
+        </g>
+        <g id="burbujasPed"></g>
+      </svg>
+    </div>
+  </article>
+
+  <article class="area" id="a-adultos">
+    <div class="area-text">
+      <span class="eyebrow">Adultos</span>
+      <h3>Recupera capacidad para tu día a día</h3>
+      <p>Atendemos a personas con EPOC, asma, bronquiectasias, enfermedad intersticial, patología neuromuscular y secuelas de hospitalización, entre otras situaciones. Trabajamos el control respiratorio, la movilidad, el manejo de secreciones y la capacidad física según la valoración.</p>
+      <a class="btn" href="#contacto">Solicitar valoración</a>
+    </div>
+    <div class="area-art">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <circle cx="240" cy="200" r="150" fill="none" stroke="#E9E1F8" stroke-width="12"/>
+        <circle id="capArc" cx="240" cy="200" r="150" fill="none" stroke="url(#gArc)" stroke-width="12" stroke-linecap="round" transform="rotate(-90 240 200)"/>
+        <defs><linearGradient id="gArc"><stop offset="0" stop-color="#C6B5EA"/><stop offset="1" stop-color="#8FC4E8"/></linearGradient></defs>
+        <g id="pulmones">
+          <path d="M240 90 L240 150 M240 150 C 225 165, 215 175, 205 195 M240 150 C 255 165, 265 175, 275 195" stroke="#9B86D3" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M226 140 C 190 140, 150 200, 152 262 C 153 300, 175 312, 200 306 C 224 300, 230 280, 230 260 Z" fill="url(#gLung)" stroke="#B7A3E6" stroke-width="2"/>
+          <path d="M254 140 C 290 140, 330 200, 328 262 C 327 300, 305 312, 280 306 C 256 300, 250 280, 250 260 Z" fill="url(#gLung)" stroke="#B7A3E6" stroke-width="2"/>
+        </g>
+        <text x="240" y="372" text-anchor="middle" class="art-label">Capacidad funcional</text>
+      </svg>
+    </div>
+  </article>
+
+  <article class="area" id="a-bronq">
+    <div class="area-text">
+      <span class="eyebrow">Bronquiectasias</span>
+      <h3>Aprende a manejar tus secreciones</h3>
+      <p>Valoramos la tos, las secreciones, la disnea y la capacidad funcional. Enseñamos técnicas de aclaramiento adaptadas, con dispositivos OPEP cuando estén indicados, y pautas de ejercicio y entrenamiento respiratorio. El objetivo es favorecer la autonomía y el autocuidado.</p>
+      <a class="btn" href="#contacto">Pedir cita</a>
+    </div>
+    <div class="area-art">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <g class="ondas" fill="none" stroke="#C6B5EA" stroke-width="2.5" stroke-linecap="round">
+          <path d="M350 130 A 90 90 0 0 1 350 270"/><path d="M380 105 A 125 125 0 0 1 380 295"/><path d="M410 80 A 160 160 0 0 1 410 320"/>
+        </g>
+        <rect x="70" y="180" width="130" height="40" rx="18" fill="#E9E1F8" stroke="#9B86D3" stroke-width="2.5"/>
+        <rect x="190" y="188" width="40" height="24" fill="#E9E1F8" stroke="#9B86D3" stroke-width="2.5"/>
+        <circle cx="290" cy="200" r="70" fill="#F4F0FC" stroke="#9B86D3" stroke-width="2.5"/>
+        <path d="M250 200 C 260 160, 320 160, 330 200" fill="none" stroke="#C6B5EA" stroke-width="2" stroke-dasharray="4 6"/>
+        <circle id="bola" cx="290" cy="200" r="22" fill="url(#gLung)" stroke="#6B56A8" stroke-width="2.5"/>
+        <g id="burbujasSh"></g>
+        <text x="240" y="350" text-anchor="middle" class="art-label">Presión espiratoria oscilante</text>
+      </svg>
+    </div>
+  </article>
+
+  <article class="area" id="a-vas">
+    <div class="area-text">
+      <span class="eyebrow">Vía aérea superior</span>
+      <h3>Cuidar la respiración nasal</h3>
+      <p>Valoramos dificultades de respiración nasal, secreciones persistentes y problemas asociados a rinitis o sinusitis. Enseñamos higiene nasal y control respiratorio; utilizamos nebulización y otras herramientas complementarias cuando proceda, en coordinación con el equipo médico.</p>
+      <a class="btn" href="#contacto">Solicitar valoración</a>
+    </div>
+    <div class="area-art">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <path class="perfil" d="M360 20 C 335 60, 325 110, 312 150 C 292 205, 258 240, 226 268 C 214 280, 226 294, 248 293 C 268 293, 280 300, 284 312 C 292 330, 280 350, 286 380"/>
+        <path class="cavidad" d="M250 285 C 290 280, 320 250, 360 250 C 400 250, 430 270, 470 300"/>
+        <g class="flujo" fill="none" stroke-linecap="round">
+          <path d="M20 270 C 80 250, 150 300, 240 284 C 300 272, 330 240, 380 250 C 420 258, 440 285, 470 300"/>
+          <path d="M30 310 C 100 300, 170 320, 240 290 C 300 266, 340 236, 390 246"/>
+          <path d="M40 230 C 110 230, 170 270, 236 280 C 290 288, 330 260, 370 256"/>
+        </g>
+        <g class="claves">
+          <text x="70" y="120">filtra</text><text x="150" y="80">calienta</text><text x="250" y="46" text-anchor="middle">humedece</text>
+        </g>
+      </svg>
+    </div>
+  </article>
+
+  <article class="area" id="a-musc">
+    <div class="area-text">
+      <span class="eyebrow">Musculatura respiratoria</span>
+      <h3>Medir antes de entrenar</h3>
+      <p>Medimos la fuerza inspiratoria y espiratoria mediante PIM y PEM cuando está indicado. A partir de los resultados, diseñamos un entrenamiento con cargas individualizadas, progresión y reevaluación. No todos los pacientes necesitan un dispositivo ni la misma intensidad.</p>
+      <a class="btn" href="#contacto">Valorar mi fuerza respiratoria</a>
+    </div>
+    <div class="area-art">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <path d="M90 270 A 150 150 0 0 1 390 270" fill="none" stroke="#E9E1F8" stroke-width="22" stroke-linecap="round"/>
+        <path id="gaugeArc" d="M90 270 A 150 150 0 0 1 390 270" fill="none" stroke="url(#gArc)" stroke-width="22" stroke-linecap="round"/>
+        <g id="ticks" stroke="#C6B5EA" stroke-width="2"></g>
+        <line id="aguja" x1="240" y1="270" x2="240" y2="145" stroke="#6B56A8" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="240" cy="270" r="14" fill="#6B56A8"/>
+        <text id="pimNum" x="240" y="330" text-anchor="middle" class="big-num">0</text>
+        <text x="240" y="356" text-anchor="middle" class="art-label">PIM · cmH₂O (ejemplo)</text>
+      </svg>
+    </div>
+  </article>
+
+  <article class="area" id="a-ejercicio">
+    <div class="area-text">
+      <span class="eyebrow">Rehabilitación pulmonar y ejercicio</span>
+      <h3>Entrenar con seguridad y objetivos</h3>
+      <p>Ofrecemos ejercicio adaptado a la capacidad de cada persona, con control de síntomas, saturación y frecuencia cardiaca cuando procede. Los programas combinan fuerza, resistencia, educación y estrategias respiratorias. Disponemos de opciones individuales y grupos reducidos, sujetos a valoración previa y disponibilidad.</p>
+      <a class="btn" href="#contacto">Consultar programas</a>
+    </div>
+    <div class="area-art">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <rect x="40" y="40" width="400" height="300" rx="26" fill="#fff" stroke="#E9E1F8" stroke-width="2"/>
+        <text x="70" y="86" class="mon-l">SpO₂</text><text id="spo2" x="70" y="126" class="mon-n">97</text><text x="128" y="126" class="mon-u">%</text>
+        <text x="250" y="86" class="mon-l">FC</text><text id="fc" x="250" y="126" class="mon-n">88</text><text x="310" y="126" class="mon-u">lpm</text>
+        <path id="ecg" class="ecg" d="M60 220 H 110 L 120 200 L 130 240 L 140 170 L 152 250 L 162 220 H 220 L 230 200 L 240 240 L 250 170 L 262 250 L 272 220 H 330 L 340 200 L 350 240 L 360 170 L 372 250 L 382 220 H 420"/>
+        <text x="70" y="300" class="mon-l">Disnea</text>
+        <rect x="150" y="288" width="250" height="12" rx="6" fill="#F4F0FC"/>
+        <rect id="disnea" x="150" y="288" width="75" height="12" rx="6" fill="#C6B5EA"/>
+        <text x="420" y="330" text-anchor="end" class="art-label" font-size="11">Datos ilustrativos</text>
+      </svg>
+    </div>
+  </article>
+
+  <article class="area" id="a-prehab">
+    <div class="area-text">
+      <span class="eyebrow">Prehabilitación y oncología</span>
+      <h3>Preparar y recuperar tu respiración</h3>
+      <p>Acompañamos a personas antes y después de cirugía torácica y durante la recuperación de procesos oncológicos. Valoramos disnea, fuerza respiratoria y capacidad funcional, también ante secuelas respiratorias tras radioterapia, siempre con coordinación médica cuando sea necesaria. El tratamiento se adapta al momento clínico.</p>
+      <a class="btn" href="#contacto">Solicitar valoración</a>
+    </div>
+    <div class="area-art">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <line x1="70" y1="190" x2="410" y2="190" stroke="#E9E1F8" stroke-width="8" stroke-linecap="round"/>
+        <line id="preLine" x1="70" y1="190" x2="410" y2="190" stroke="url(#gArc)" stroke-width="8" stroke-linecap="round"/>
+        <g class="hito" id="h1"><circle cx="70" cy="190" r="22"/><text x="70" y="250" text-anchor="middle">Antes</text><text x="70" y="272" text-anchor="middle" class="sub">Prepararse</text></g>
+        <g class="hito" id="h2"><circle cx="240" cy="190" r="22"/><text x="240" y="250" text-anchor="middle">Cirugía</text><text x="240" y="272" text-anchor="middle" class="sub">Coordinación médica</text></g>
+        <g class="hito" id="h3"><circle cx="410" cy="190" r="22"/><text x="410" y="250" text-anchor="middle">Después</text><text x="410" y="272" text-anchor="middle" class="sub">Recuperarse</text></g>
+        <text x="240" y="110" text-anchor="middle" class="frase">Prepararse antes. Recuperarse mejor después.</text>
+      </svg>
+    </div>
+  </article>
+
+  <article class="area" id="a-foto">
+    <div class="area-text">
+      <span class="eyebrow">Fotobiomodulación</span>
+      <h3>Una herramienta complementaria</h3>
+      <p>La fotobiomodulación de baja intensidad puede formar parte de un plan terapéutico individualizado en casos seleccionados. Su indicación depende de la valoración, la evidencia disponible y las contraindicaciones. No sustituye el diagnóstico ni el tratamiento médico.</p>
+      <a class="btn" href="#contacto">Consultar indicación</a>
+    </div>
+    <div class="area-art art-foto">
+      <svg viewBox="0 0 480 380" aria-hidden="true">
+        <defs>
+          <radialGradient id="gSol"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#F3D9F0"/><stop offset="1" stop-color="#F3D9F0" stop-opacity="0"/></radialGradient>
+          <linearGradient id="gRayo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2C9E6" stop-opacity=".9"/><stop offset="1" stop-color="#C6B5EA" stop-opacity="0"/></linearGradient>
+        </defs>
+        <g id="rayos">
+          <path d="M100 80 L 470 250 L 450 300 Z" fill="url(#gRayo)"/>
+          <path d="M100 80 L 400 340 L 350 360 Z" fill="url(#gRayo)"/>
+          <path d="M100 80 L 300 380 L 250 380 Z" fill="url(#gRayo)"/>
+          <path d="M100 80 L 480 170 L 470 210 Z" fill="url(#gRayo)"/>
+        </g>
+        <circle id="sol" cx="100" cy="80" r="80" fill="url(#gSol)"/>
+        <g id="chispas" fill="#fff"></g>
+        <text x="460" y="360" text-anchor="end" class="art-label">«La valoración clínica sigue siendo lo más importante.»</text>
+      </svg>
+    </div>
+  </article>
+</section>
+
+
+<!-- ============ ISABEL ============ -->
+<section class="isabel" id="isabel">
+  <div class="isabel-grid">
+    <div class="isabel-foto">
+      <svg viewBox="0 0 440 540" id="isabelSvg" aria-label="Espacio reservado para la fotografía de Isabel Zaldúa Ponce">
+        <defs>
+          <mask id="clipMariposa" maskUnits="userSpaceOnUse" x="0" y="0" width="440" height="540">
+            <g id="clipBf" fill="#fff"><g transform="translate(220 270)">
+              <path d="M0 -10 C -40 -190, -250 -230, -230 -60 C -220 20, -90 30, 0 10 Z"/>
+              <path d="M0 -10 C 40 -190, 250 -230, 230 -60 C 220 20, 90 30, 0 10 Z"/>
+              <path d="M0 20 C -100 50, -190 150, -120 200 C -60 230, -10 120, 0 40 Z"/>
+              <path d="M0 20 C 100 50, 190 150, 120 200 C 60 230, 10 120, 0 40 Z"/>
+              <rect id="clipRect" x="-220" y="-270" width="440" height="540" rx="36" transform="scale(0)"/>
+            </g></g>
+          </mask>
+          <linearGradient id="gFoto" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9E1F8"/><stop offset="1" stop-color="#C6B5EA"/></linearGradient>
+        </defs>
+        <g mask="url(#clipMariposa)">
+          <rect width="440" height="540" fill="url(#gFoto)"/>
+          <circle cx="220" cy="200" r="78" fill="#fff" opacity=".55"/>
+          <path d="M80 540 C 90 400, 160 330, 220 330 C 280 330, 350 400, 360 540 Z" fill="#fff" opacity=".55"/>
+          <text x="220" y="500" text-anchor="middle" class="art-label">Fotografía real de Isabel</text>
+        </g>
+      </svg>
+      <div class="badge"><span id="anios">0</span><small>años dedicados a la<br>fisioterapia respiratoria</small></div>
+    </div>
+    <div class="isabel-text">
+      <span class="eyebrow">Isabel Zaldúa Ponce</span>
+      <h2 class="sec-title" style="text-align:left">Más de 20 años dedicados <em>al cuidado respiratorio</em></h2>
+      <p class="sec-lead">Enfermera y fisioterapeuta respiratoria, directora de Clínica Respira Conmigo. Mi trayectoria integra atención a bebés, niños y adultos, formación de profesionales sanitarios y docencia. Mi forma de trabajar parte de la valoración, la individualización y la reevaluación.</p>
+      <ul class="hitos">
+        <li><b>Docencia</b>Tutora de prácticas clínicas del Grado en Fisioterapia de la Universidad Europea de Canarias.</li>
+        <li><b>Formación</b>Actividades docentes para el Servicio Canario de la Salud, Atención Primaria, Colegio de Fisioterapeutas y ESSSCAN.</li>
+        <li><b>Beca SEPAR Solidaria 2014</b>Participación docente en Nicaragua con médicos, enfermeros y fisioterapeutas.</li>
+      </ul>
+      <div class="ctas"><a class="btn" href="#contacto">Pedir cita</a><a class="btn ghost" href="#">Conocer mi trayectoria</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LA CLÍNICA ============ -->
+<section class="clinica" id="clinica-espacio">
+  <div class="sec-head">
+    <span class="eyebrow">La clínica</span>
+    <h2 class="sec-title">Un espacio dedicado <em>a la respiración</em></h2>
+    <p class="sec-lead">Contamos con espacios para valoración, tratamiento individual, atención pediátrica y ejercicio adaptado. Utilizamos tecnología de evaluación y entrenamiento como apoyo al razonamiento clínico.</p>
+  </div>
+  <div class="galeria">
+    <figure class="g1"><div class="ph"></div><figcaption>Valoración respiratoria</figcaption></figure>
+    <figure class="g2"><div class="ph"></div><figcaption>Tratamiento individual</figcaption></figure>
+    <figure class="g3"><div class="ph"></div><figcaption>Ejercicio y readaptación</figcaption></figure>
+    <figure class="g4"><div class="ph"></div><figcaption>Pediatría</figcaption></figure>
+  </div>
+  <p class="nota-fotos">Espacios reservados para fotografías reales de la clínica.</p>
+</section>
+
+<!-- ============ MEDICAER: NOCHE ============ -->
+<section class="medicaer" id="medicaer">
+  <div class="cielo" id="cielo"></div>
+  <svg class="luna" viewBox="0 0 200 200" aria-hidden="true"><path d="M130 20 A 85 85 0 1 0 185 140 A 70 70 0 1 1 130 20 Z"/></svg>
+  <div class="noche-copy">
+    <span class="eyebrow">MedicAer Canarias</span>
+    <h2 class="sec-title">Sueño, CPAP y <em>soluciones respiratorias</em></h2>
+    <p class="sec-lead">Te orientamos en la elección, adaptación y cuidado de equipos y accesorios respiratorios. Disponemos de servicios de asesoramiento, alquiler de AutoCPAP, mascarillas, recambios y dispositivos de entrenamiento y manejo de secreciones. La selección se realiza según tus necesidades y, cuando corresponda, la prescripción médica.</p>
+    <div class="ctas"><a class="btn btn-light" href="#contacto">Solicitar asesoramiento</a><a class="btn ghost-light" href="#catalogo">Ver catálogo</a></div>
+  </div>
+</section>
+
+<!-- ============ MEDICAER: SERVICIOS ============ -->
+<section class="servicios">
+  <div class="serv-grid">
+    <article class="serv"><span class="ico">☾</span><h3>Sueño y CPAP</h3><p>Te ayudamos a resolver dudas sobre adaptación a CPAP, ajuste de mascarilla, fugas, confort y mantenimiento. No modifiques por tu cuenta la presión prescrita.</p><a href="#contacto">Solicitar asesoramiento →</a></article>
+    <article class="serv"><span class="ico">⌂</span><h3>Alquiler AutoCPAP</h3><p>Alquiler sujeto a disponibilidad y a las condiciones del servicio. Te orientamos sobre el equipo y los accesorios necesarios, respetando la indicación médica.</p><a href="#contacto">Consultar disponibilidad →</a></article>
+    <article class="serv"><span class="ico">∿</span><h3>Poligrafía cardiorrespiratoria</h3><p>Registra variables respiratorias y de oxigenación durante el sueño. Te explicamos la colocación del equipo; los resultados requieren valoración médica.</p><a href="#contacto">Consultar estudio →</a></article>
+    <article class="serv"><span class="ico">♡</span><h3>MedicAer Care</h3><p>Acompañamiento para usuarios de CPAP: confort, ajuste de la mascarilla y estado de filtros, circuitos y accesorios, según las recomendaciones del fabricante.</p><a href="#contacto">Consultar MedicAer Care →</a></article>
+    <article class="serv"><span class="ico">◌</span><h3>Mascarillas y recambios</h3><p>Mascarillas y accesorios para distintos equipos. Te orientamos sobre talla, ajuste y compatibilidad antes de elegir.</p><a href="#catalogo">Consultar compatibilidad →</a></article>
+  </div>
+</section>
+
+<!-- ============ CPAP DESPIECE ============ -->
+<section class="despiece" id="despiece">
+  <div class="despiece-inner">
+    <div class="sec-head">
+      <span class="eyebrow eb-blue">Conoce tu equipo</span>
+      <h2 class="sec-title">Cada pieza <em class="em-blue">cuenta en tu terapia</em></h2>
+      <p class="sec-lead">Filtros, circuito, humidificador y mascarilla: te ayudamos a saber qué recambio necesita tu equipo y cuándo renovarlo.</p>
+    </div>
+    <svg class="cpap" id="cpap" viewBox="0 0 900 440" aria-label="Equipo CPAP con sus piezas: equipo, humidificador, filtro, circuito y mascarilla">
+      <g id="pTubo"><path d="M420 190 C 420 100, 300 70, 215 118" fill="none" stroke="#C9D8F2" stroke-width="18" stroke-linecap="round"/>
+        <path d="M420 190 C 420 100, 300 70, 215 118" fill="none" stroke="#fff" stroke-width="18" stroke-dasharray="2 7" stroke-linecap="butt" opacity=".9"/></g>
+      <g id="pMascara"><path d="M150 108 C 170 80, 220 85, 225 120 C 230 155, 195 175, 172 168 C 145 160, 135 128, 150 108 Z" fill="#EEF4FD" stroke="#7FA2DC" stroke-width="3"/>
+        <path d="M150 110 C 110 90, 100 160, 140 175" fill="none" stroke="#9DB8EC" stroke-width="6" stroke-linecap="round"/></g>
+      <g id="pFiltro"><rect x="290" y="232" width="18" height="64" rx="5" fill="#fff" stroke="#7FA2DC" stroke-width="2.5"/>
+        <path d="M294 240 v48 M299 240 v48 M304 240 v48" stroke="#C9D8F2" stroke-width="1.5"/></g>
+      <g id="pEquipo"><rect x="305" y="190" width="230" height="140" rx="30" fill="#F7FAFF" stroke="#7FA2DC" stroke-width="3"/>
+        <rect x="340" y="220" width="96" height="54" rx="10" fill="#DCE8F8"/><path d="M352 256 l14 -14 l12 10 l18 -20" fill="none" stroke="#7FA2DC" stroke-width="2.5"/>
+        <circle cx="485" cy="247" r="20" fill="#EEF4FD" stroke="#7FA2DC" stroke-width="2.5"/></g>
+      <g id="pHumid"><rect x="535" y="206" width="100" height="124" rx="26" fill="#EAF2FC" stroke="#7FA2DC" stroke-width="3"/>
+        <path d="M548 280 C 565 270, 580 290, 597 280 S 625 270, 622 282 L 622 310 Q 622 318, 614 318 L 556 318 Q 548 318, 548 310 Z" fill="#B9D3F2"/></g>
+      <g class="etiq" id="eEquipo"><line x1="420" y1="335" x2="420" y2="395"/><text x="420" y="418" text-anchor="middle">Equipo CPAP / AutoCPAP</text></g>
+      <g class="etiq" id="eHumid"><line x1="700" y1="200" x2="760" y2="150"/><text x="764" y="144">Humidificador</text></g>
+      <g class="etiq" id="eFiltro"><line x1="160" y1="300" x2="110" y2="340"/><text x="104" y="362" text-anchor="middle">Filtros</text></g>
+      <g class="etiq" id="eTubo"><line x1="330" y1="40" x2="330" y2="10"/><text x="330" y="0" text-anchor="middle">Circuito</text></g>
+      <g class="etiq" id="eMasc"><line x1="110" y1="80" x2="70" y2="40"/><text x="70" y="26" text-anchor="middle">Mascarilla</text></g>
+    </svg>
+    <div class="ctas centro"><a class="btn btn-blue" href="#catalogo" data-filtro="dormir">Ver recambios de sueño</a></div>
+  </div>
+</section>
+
+
+<!-- ============ CATÁLOGO ============ -->
+<section class="catalogo" id="catalogo">
+  <div class="sec-head">
+    <span class="eyebrow eb-blue">Catálogo MedicAer</span>
+    <h2 class="sec-title">¿Qué <em class="em-blue">necesitas?</em></h2>
+    <p class="sec-lead">No todos los dispositivos respiratorios son adecuados para todas las personas. Si tienes dudas, podemos orientarte antes de elegir.</p>
+  </div>
+  <div class="finder" role="tablist" aria-label="Filtrar productos por necesidad">
+    <button class="chip on" data-n="todo">Todo</button>
+    <button class="chip" data-n="dormir">☾ Dormir mejor</button>
+    <button class="chip" data-n="entrenar">◎ Entrenar la respiración</button>
+    <button class="chip" data-n="secreciones">◌ Soltar secreciones</button>
+    <button class="chip" data-n="nariz">∿ Cuidar la nariz</button>
+    <button class="chip" data-n="inhalar">◍ Terapia inhalada</button>
+    <button class="chip" data-n="oxigeno">○ Controlar el oxígeno</button>
+  </div>
+  <div class="buscar"><input id="buscar" type="search" placeholder="Buscar por nombre o marca…" aria-label="Buscar producto"><span id="contador"></span></div>
+  <div class="grid-prod" id="gridProd"></div>
+  <p class="nota-cat">Catálogo informativo: sin compra online. Consulta disponibilidad, compatibilidad y precio vigente con nuestro equipo.</p>
+</section>
+
+<dialog class="ficha" id="ficha" aria-labelledby="fNombre">
+  <button class="cerrar" id="fCerrar" aria-label="Cerrar ficha">×</button>
+  <div class="ficha-grid">
+    <div class="ficha-img"><img id="fImg" alt=""></div>
+    <div class="ficha-txt">
+      <span class="eyebrow eb-blue" id="fCat"></span>
+      <h3 id="fNombre"></h3>
+      <p id="fDesc"></p>
+      <div id="fOpc" class="opciones"></div>
+      <p class="f-precio" id="fPrecio"></p>
+      <p class="f-disp">Disponibilidad: <b>consultar</b></p>
+      <div class="ctas">
+        <a class="btn btn-blue" id="fWa" target="_blank" rel="noopener">Consultar disponibilidad</a>
+        <a class="btn ghost" id="fAse" href="#contacto">Necesito asesoramiento</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ PREGUNTAS FRECUENTES ============ -->
+<section class="faq" id="faq">
+  <div class="sec-head">
+    <span class="eyebrow">Preguntas frecuentes</span>
+    <h2 class="sec-title">Resolvemos <em>tus dudas</em></h2>
+  </div>
+  <div class="faq-list">
+    <details><summary>¿Necesito derivación médica?</summary><p>No siempre. Depende del motivo de consulta y de la situación clínica. Si durante la valoración detectamos que es necesaria una valoración médica o de otro profesional, lo indicaremos.</p></details>
+    <details><summary>¿Qué ocurre en la primera valoración?</summary><p>Revisamos síntomas, antecedentes, tratamientos y necesidades. Según el caso podemos valorar patrón respiratorio, auscultación, saturación, tos, musculatura respiratoria, tolerancia al esfuerzo y capacidad funcional.</p></details>
+    <details><summary>¿La fisioterapia respiratoria es solo para enfermedad pulmonar?</summary><p>No. También puede estar indicada en vía aérea superior, debilidad muscular respiratoria, cirugía, desacondicionamiento o dificultades relacionadas con el ejercicio.</p></details>
+    <details><summary>¿Se puede hacer fisioterapia respiratoria en bebés?</summary><p>Sí, cuando existe indicación. La valoración y las técnicas se adaptan a la edad y al momento clínico.</p></details>
+    <details><summary>¿Qué son PIM y PEM?</summary><p>Medidas de fuerza inspiratoria y espiratoria que ayudan a valorar si existe debilidad y si puede estar indicado un entrenamiento específico.</p></details>
+    <details><summary>¿Cuántas sesiones necesitaré?</summary><p>No existe un número estándar. Depende del problema, los objetivos y la respuesta al tratamiento. Tras la valoración podemos orientar la frecuencia más adecuada.</p></details>
+    <details><summary>¿El ejercicio está controlado?</summary><p>Cuando se incorpora ejercicio terapéutico o readaptación, se adapta a cada persona y puede monitorizarse mediante saturación, frecuencia cardiaca, disnea, fatiga y respuesta al esfuerzo.</p></details>
+    <details><summary>¿Puedo comprar directamente un dispositivo de MedicAer?</summary><p>El catálogo permite consultar productos y disponibilidad. Cuando el dispositivo requiere orientación o adaptación, se recomienda solicitar asesoramiento antes de elegir.</p></details>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="contacto" id="contacto">
+  <div class="contacto-grid">
+    <div class="contacto-info">
+      <span class="eyebrow">Contacto</span>
+      <h2 class="sec-title" style="text-align:left">¿Cómo podemos <em>ayudarte?</em></h2>
+      <p class="sec-lead">Si necesitas fisioterapia respiratoria, solicita una valoración. Si buscas un equipo, recambio o asesoramiento sobre CPAP, contacta con MedicAer. Te orientaremos sobre el siguiente paso.</p>
+      <ul class="datos">
+        <li><b>Teléfono</b><span>[pendiente de validar]</span></li>
+        <li><b>WhatsApp</b><span>[pendiente de validar]</span></li>
+        <li><b>Dirección</b><span>[pendiente de validar] · Tenerife</span></li>
+        <li><b>Horario</b><span>[bloque único global, pendiente de validar]</span></li>
+      </ul>
+      <div class="mapa">Mapa de ubicación</div>
+    </div>
+    <form class="form" id="form" novalidate>
+      <label>Nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Teléfono o correo<input name="contacto" required autocomplete="tel"></label>
+      <label>Área de interés
+        <select name="area" id="areaSel">
+          <option>Fisioterapia respiratoria (adultos)</option><option>Pediatría</option><option>Bronquiectasias</option>
+          <option>Vía aérea superior</option><option>Musculatura respiratoria</option><option>Rehabilitación pulmonar y ejercicio</option>
+          <option>Prehabilitación y oncología</option><option>Fotobiomodulación</option>
+          <option>MedicAer · Asesoramiento CPAP</option><option>MedicAer · Alquiler AutoCPAP</option><option>MedicAer · Consulta de producto</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" required name="privacidad"> He leído y acepto la <a href="#">política de privacidad</a>.</label>
+      <p class="aviso">Por tu privacidad, no incluyas datos clínicos en este formulario. Los comentaremos contigo en consulta.</p>
+      <button class="btn" type="submit">Enviar solicitud</button>
+      <p class="ok" id="formOk" hidden>¡Gracias! Te contactaremos lo antes posible. (Prototipo: el formulario no envía datos.)</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ CIERRE ============ -->
+<section class="cierre" id="cierre">
+  <div class="cierre-in">
+    <h2 class="sec-title">Respirar bien lo cambia todo. <em>Respira Conmigo.</em></h2>
+    <div class="anillo"><div class="giro" id="anillo"></div><a class="btn btn-xl" href="#contacto">Pedir cita</a></div>
+    <a class="link-ma" href="#contacto">o contacta con MedicAer →</a>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="pie-in">
+    <div><p class="logo">Respira Conmigo</p><p>Clínica de fisioterapia respiratoria en Tenerife.<br>MedicAer Canarias SLU · Sueño, CPAP y dispositivos.</p></div>
+    <nav><a href="#clinica">Áreas clínicas</a><a href="#isabel">Isabel Zaldúa</a><a href="#medicaer">MedicAer</a><a href="#catalogo">Catálogo</a><a href="#faq">Preguntas frecuentes</a></nav>
+    <nav><a href="#">Aviso legal</a><a href="#">Privacidad</a><a href="#">Cookies</a></nav>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollToPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.27/dist/lenis.min.js"></script>
+<script src="js/suave.js"></script>
+<script src="js/menu.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lottie-web@5.13.0/build/player/lottie_svg.min.js"></script>
+<script src="assets/mariposa.js"></script>
+<script src="js/mariposas.js"></script>
+<script src="js/portada.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
+<script src="data/productos.js"></script>
+<script src="js/secciones.js"></script>
+<script src="js/catalogo.js"></script>
+<script src="js/aire.js"></script>
+</body>
+</html>

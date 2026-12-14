@@ -1,0 +1,5 @@
+# Archivos privados que no se publican
+*.csv
+*.docx
+instrucciones
+__pycache__/
